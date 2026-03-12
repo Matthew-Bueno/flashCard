@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Term & Definition → Flashcards</h1>
+
+        <div class="container2">
+            <div class="inputs">
+                <h3>Term</h3>
+                <input id="term" type="text" placeholder="Example: Variable">
+            </div>
+            
+            <div class="inputs">
+                <h3>Definition</h3>
+                <textarea id="definition" placeholder="Example: A container that stores a value."></textarea>
+            </div>
+        </div>
+
+        <div class="buttons">
+            <button class="save" onclick="saveTerm()">Save Term</button>
+            <button class="generateFlashcards" onclick="generateFlashcards()">Generate Flashcards</button>
+            <button class="clearAll" onclick="clearAll()">Clear All</button>
+        </div>
+        
+        <div id="generateFlashcardsOutside">
+            <!-- <div id="generateFlashcardsInside"></div> -->
+        </div>
+
+       
+    
+    </div>
+</body>
+</html>
